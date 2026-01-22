@@ -9,7 +9,6 @@ import JavascriptSvg from "@/public/icons/javascript.svg";
 import TypescriptSvg from "@/public/icons/typescript.svg";
 import PHPSvg from "@/public/icons/php-logo.svg";
 
-
 // Libraries
 import ReactjsSvg from "@/public/icons/reactjs.svg";
 import TailwindcssSvg from "@/public/icons/tailwindcss.svg";
@@ -35,7 +34,7 @@ export const SKILLS_DATA: SkillsShowcaseProps["skills"] = [
       { name: "CSS", icon: CsssSvg },
       { name: "Javascript", icon: JavascriptSvg },
       { name: "Typescript", icon: TypescriptSvg },
-      { name: "PHP", icon: PHPSvg }
+      { name: "PHP", icon: PHPSvg },
     ],
   },
   {
@@ -65,7 +64,6 @@ export const SKILLS_DATA: SkillsShowcaseProps["skills"] = [
     skills: [
       { name: "GitHub", icon: GitSvg },
       { name: "Vercel", icon: PostmanSvg },
-      
     ],
   },
 ];
