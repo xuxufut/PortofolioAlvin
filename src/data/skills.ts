@@ -7,11 +7,14 @@ import HtmlSvg from "@/public/icons/html.svg";
 import CsssSvg from "@/public/icons/css.svg";
 import JavascriptSvg from "@/public/icons/javascript.svg";
 import TypescriptSvg from "@/public/icons/typescript.svg";
+import PHPSvg from "@/public/icons/php-logo.svg";
+
 
 // Libraries
 import ReactjsSvg from "@/public/icons/reactjs.svg";
 import TailwindcssSvg from "@/public/icons/tailwindcss.svg";
 import ViteSvg from "@/public/icons/vite.svg";
+import laravelSvg from "@/public/icons/Laravel-Logo.wine.svg";
 
 // Backend
 import NodejsSvg from "@/public/icons/nodejs.svg";
@@ -32,6 +35,7 @@ export const SKILLS_DATA: SkillsShowcaseProps["skills"] = [
       { name: "CSS", icon: CsssSvg },
       { name: "Javascript", icon: JavascriptSvg },
       { name: "Typescript", icon: TypescriptSvg },
+      { name: "PHP", icon: PHPSvg }
     ],
   },
   {
@@ -42,6 +46,7 @@ export const SKILLS_DATA: SkillsShowcaseProps["skills"] = [
       { name: "React Router Dom", icon: ReactRouterDomIcon },
       { name: "Tailwindcss", icon: TailwindcssSvg },
       { name: "Vite", icon: ViteSvg },
+      { name: "Laravel", icon: laravelSvg },
     ],
   },
   {
