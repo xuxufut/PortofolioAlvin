@@ -52,14 +52,15 @@ export const SKILLS_DATA: SkillsShowcaseProps["skills"] = [
     sectionName: "Databases and ORMs",
     skills: [
       { name: "MongoDB", icon: MongoDBSvg },
-      { name: "PostgreSQL", icon: PostgressSvg },
+      { name: "Laragon", icon: PostgressSvg },
     ],
   },
   {
     sectionName: "Tools and Technologies",
     skills: [
-      { name: "Git", icon: GitSvg },
-      { name: "Postman", icon: PostmanSvg },
+      { name: "GitHub", icon: GitSvg },
+      { name: "Vercel", icon: PostmanSvg },
+      
     ],
   },
 ];

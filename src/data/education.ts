@@ -30,7 +30,7 @@ export const EDUCATION: ExperienceShowcaseListItemProps[] = [
       href: "https://www.bing.com/ck/a?!&&p=52d611673c186e117b79835225e207f081be2511bceff3a101d3426ff252b7dfJmltdHM9MTc2ODk1MzYwMA&ptn=3&ver=2&hsh=4&fclid=1bccc53e-2274-66c2-2e04-d331231f67f5&psq=smkn+2+surabaya&u=a1aHR0cHM6Ly93ZWIuc21rbjJzYnkuc2NoLmlkLw",
     },
     date: "2025-Sekarang",
-    location: "Jl.Tentara Genie Pelajar No 26, Mumbai",
+    location: "Jl.Tentara Genie Pelajar No 26, Surabaya",
     description:
       "Menempuh pendidikan di SMKN2 Surabaya dari tahun 2025 hingga sekarang, mengembangkan keterampilan akademis dan sosial yang penting untuk pertumbuhan pribadi.",
   },

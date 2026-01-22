@@ -16,7 +16,7 @@ export const PROJECT_SHOWCASE: ProjectShowcaseListItem[] = [
   {
     index: 1,
     title: "My Portofolio",
-    href: "/About",
+    href: "https://github.com/xuxufut/PortofolioAlvin",
     tags: ["Reactjs", "Tailwindcss", "Vite", "React-router-dom", "Vercel"],
     image: {
       LIGHT: "/images/projects/manyGamesLight.webp",
